@@ -1,0 +1,11 @@
+{
+    "estimator_models":[
+        "RandomForest"
+    ],
+    "classification_models":[
+        "RandomForest",
+        "MLPClassifier",
+        "LogisticRegression",
+        "DecisionTree"
+    ]
+}

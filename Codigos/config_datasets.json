@@ -1,0 +1,26 @@
+[
+    {
+        "name": "bank",
+        "processing_stage":"scaled",
+        "label_name": "y",
+        "negative_label": "no",
+        "sensitive_attribute": "marital",
+        "protected_value": "single"
+    },
+    {
+        "name": "adult",
+        "processing_stage":"scaled",
+        "label_name": "income",
+        "negative_label": "<=50K",
+        "sensitive_attribute": "gender",
+        "protected_value": "Female"
+    },
+    {
+        "name": "compas",
+        "processing_stage":"encoded",
+        "label_name": "Two_yr_Recidivism",
+        "negative_label": 1,
+        "sensitive_attribute": "African_American",
+        "protected_value": 1
+    }
+]

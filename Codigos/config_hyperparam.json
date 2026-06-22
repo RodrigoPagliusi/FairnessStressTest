@@ -1,0 +1,36 @@
+{
+    "RandomForest": {
+        "n_estimators": { "type": "int", "low": 50, "high": 500, "step": 50 },
+        "max_depth": { "type": "int", "low": 5, "high": 50, "step": 5 },
+        "min_samples_split": { "type": "int", "low": 2, "high": 10, "step": 2 },
+        "min_samples_leaf": { "type": "int", "low": 1, "high": 5, "step": 1 },
+        "bootstrap": { "type": "categorical", "choices": [true, false] }
+    },
+    "DecisionTree": {
+        "max_depth": { "type": "int", "low": 1, "high": 30, "step": 1 },
+        "min_samples_split": { "type": "int", "low": 2, "high": 10, "step": 2 },
+        "min_samples_leaf": { "type": "int", "low": 1, "high": 5, "step": 1 },
+        "criterion": { "type": "categorical", "choices": ["gini", "entropy", "log_loss"] }
+    },
+    "LogisticRegression": {
+        "penalty": { "type": "categorical", "choices": ["l1", "l2", "elasticnet"] },
+        "C": { "type": "float", "low": 0.01, "high": 100, "log": true },
+        "l1_ratio": { "type": "float", "low": 0.0, "high": 1.0 },
+        "solver": { "type": "categorical", "choices": ["saga"] },
+        "max_iter": { "type": "int", "low": 1000, "high": 10000, "step": 1000 }
+    },
+    "MLPClassifier": {
+        "hidden_layer_sizes": { "type": "categorical", "choices": [0, 1, 2] },
+        "activation": { "type": "categorical", "choices": ["logistic", "tanh", "relu"] },
+        "solver": { "type": "categorical", "choices": ["lbfgs", "adam"] },
+        "alpha": { "type": "float", "low": 1e-5, "high": 1e-2, "log": true },
+        "learning_rate": { "type": "categorical", "choices": ["constant", "adaptive"] },
+        "learning_rate_init": { "type": "float", "low": 1e-4, "high": 1e-2, "log": true }
+    },
+    "SVC": {
+        "C": { "type": "float", "low": 0.001, "high": 1000, "log": true },
+        "kernel": { "type": "categorical", "choices": ["linear", "rbf", "poly", "sigmoid"] },
+        "gamma": { "type": "categorical", "choices": ["scale", "auto"] },
+        "degree": { "type": "int", "low": 2, "high": 5, "step": 1 }
+    }
+}
